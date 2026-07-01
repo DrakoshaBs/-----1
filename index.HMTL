@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <table>
+    <caption>Рейтинг персонажів в БС</caption> <!-- заголовок таблиці -->
+
+    <thead> <!-- шапка таблиці -->
+      <tr>
+        <th>Номер</th>
+        <th>Рідкість</th>
+        <th>Ім'я</th>
+        <th>Кубки</th>
+        <th>Оцінка персонажа</th>
+        <th>Скін</th>
+      </tr>
+    </thead>
+
+    <tbody> <!-- тіло таблиці -->
+      <tr>
+        <td>1</td>
+        <td>Початковий</td>
+        <td>Шеллі</td>
+        <td>1000</td>
+        <th>9/10</th>
+        <td><img src="/Знімок екрана 2026-01-15 о 16.41.44.png" alt="шеллі" width="100px"></td>
+      </tr>
+
+      <tr>
+        <td>2</td>
+        <td>Епік</td>
+        <td>Гріфф</td>
+        <td>1027</td>
+        <th>10/10</th>
+        <td><img src="/Знімок екрана 2026-01-15 о 16.46.20.png" alt="гріфф" width="100px"></td>
+      </tr>
+
+      <tr>
+        <td>3</td>
+        <td>Легендарний</td>
+        <td>Спайк</td>
+        <td>1111</td>
+        <th>21/10</th>
+        <td><img src="/Знімок екрана 2026-01-15 о 16.51.07.png" alt="спайк" width="100px"></td>
+      <tr>
+
+      
+      
+
+
+<tr>
+        <td>Епік</td>
+        <td>Ємз</td>
+        <td>1104</td>
+        <th>10/10</th>
+        <td><td>
+    </tbody>
+<tr>
+<tr>
+
+        <td>Єпік</td>
+        <td>Бібі</td>
+        <th>1048</th>
+        <th>8,5/10</th>
+        <td>"C:\Users\oboyc\Pictures\Saved Pictures\зображення_viber_2026-01-15_18-06-55-712.jpg"<td
+  
+  
+
+<tr>
+        <td>Міфік</td>
+        <th>Чарлі</th>
+        <th>1028</th>
+        <th>9/10</th>
+        <td>"C:\Users\oboyc\Pictures\Saved Pictures\зображення_viber_2026-01-15_18-19-48-464.jpg"<td
+<tr>
+
+
+<tr>
+
+        <th>Епік</th>
+        <th>Беа</th>
+        <th>1005</th>
+        <th>8,3/10</th>
+        <td>"C:\Users\oboyc\Pictures\Saved Pictures\зображення_viber_2026-01-15_18-25-22-129.jpg" "C:\Users\oboyc\Pictures\Saved Pictures\зображення_viber_2026-01-15_18-25-22-267.jpg"<td>
+<tr>
+
+        <th>Епік</th>
+        <th>Пєм</th>
+        <th>1000</th>
+        <th>9/10</th>
+        <td>"C:\Users\oboyc\Pictures\Saved Pictures\зображення_viber_2026-01-15_18-33-03-240.jpg"<td>
+<tr>
+
+<tr>
+        <th>Епік</th>
+        <th>Гейл</th>
+        <th>1000</th>
+        <th>12/10</th>
+        <td>"C:\Users\oboyc\Pictures\Saved Pictures\зображення_viber_2026-01-15_18-36-57-890.jpg"<td>
+<tr>
+
+
+        <th>Міфік</th>
+        <th>Генерал Гавс</th>
+        <th>1000</th>
+        <th>8/10</th>
+        <td>"C:\Users\oboyc\Pictures\Saved Pictures\зображення_viber_2026-01-15_18-41-36-642.jpg"<td>
+
+
+</body>
+
+</html>
+
+      
